@@ -84,6 +84,7 @@ The manifest records all 120 selected rows, rather than only examples that suppo
 
 ## Organizational evidence
 
+- June's later assessment: novelty was not applied fairly; he does not think anyone built a RAG/retrieval corpus of benchmark tasks to compare incoming submissions. Preserve his uncertainty about the tooling. This qualifies any positive account of similarity detection: the November 10 notes establish that flags were useful, not their search corpus, completeness, or consistent application. No implementation audit or comparison of matched acceptance/rejection cases has been performed. A systematic comparison process need not specifically use RAG, and retrieval would still require judgment about ability-level overlap.
 - November 10 meeting: significant disagreement between reviewers; June's earlier Slack post cited as a useful calibration example. Need the original post or internal comments before describing its content or outcome.
 - November 10 meeting: similarity detection by the review agent described as useful. Debate mode, reviewer leaderboard, and a shared heuristics document were proposed or agreed; implementation and impact are not established by those notes.
 - December 1 UI: revision histories and field/code diffs are implemented and visible. The supplied Slack exchange documents June requesting diffs and Achu committing to the change. This supports a concrete contribution to the review process; its effect on throughput is unmeasured.
