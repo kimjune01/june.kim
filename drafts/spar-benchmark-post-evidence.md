@@ -13,6 +13,7 @@ Working research notes, December 1, 2026. Companion lesson bullets: [building-a-
 
 ## Sources
 
+- [NIST Assembly Performance Metrics and Test Methods](https://www.nist.gov/el/intelligent-systems-division-73500/robotic-grasping-and-manipulation-assembly/assembly), read December 1, 2026; page lists updated October 1, 2026. It provides modular assembly boards covering insertion, fastening, gears, belts, cables, and harnesses, with replication/design resources and evaluation guidance. This establishes relevant prior work, not equivalence to any particular submission. June argues that reproducing such tasks needs an explicit contribution; he understood scoring/reporting to be outside the program's scope. That scope claim is his account, not established by the NIST page or the current Robocurve website.
 - [Slack discussion notes supplied by June](spar-review-discussion-notes.md): recurring review categories, revision-history problems, request for diffs, scoring debate and working resolution, reviewer feedback, maintenance, budget, and fidelity concerns. Dates and permalinks were not supplied. Proposals and commitments are distinguished from implemented changes.
 - [Saved meeting summaries](spar-meeting-notes-fall-2026.md): September 22, October 8 and 13, November 10 and 24.
 - [Review board](https://tasks.robocurve.org/admin), Review queue and Decisions views. Find entries by the task IDs below. No stable task-specific URL was exposed in the inspected UI.
