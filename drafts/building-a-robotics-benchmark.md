@@ -32,6 +32,7 @@ Can we simulate it, afford it, run it at the station, and repeatably score it?
 
 Does success demonstrate the ability or useful outcome we claim to measure?
 
+- **Undermodeling was a major reason for rejection.** Several simulations left out mechanics or environmental features essential to the claimed task. Success in the simplified scene could therefore demonstrate a different, easier capability. Examples include unused fasteners in humanoid assembly, missing mouth anatomy in care tasks, and simulation-only levers replacing real mechanisms. The issue was whether the omitted features carried the difficulty, rather than whether every detail was modeled.
 - **Require evidence for the claimed impact.** Late comparator-task feedback asked for evidence of how widely workers performed the relevant measurement. A plausible occupational story needs support. TK-ZPA52T.
 - **Define the ability before writing the instruction.** In the lamp task, explaining that the cord was too short and telling the robot to move the lamp gave away the hazard reasoning. The accepted revision kept only the request to put the plug in the tray. Original: TK-6V2MQF; revision: TK-YAY23F.
 - **The right amount of guidance depends on the capability being tested.** Removing procedural hints helped test hazard recognition in the lamp task. Detailed instructions could remain useful in the hotend task, where executing the physical manipulation was the challenge.
