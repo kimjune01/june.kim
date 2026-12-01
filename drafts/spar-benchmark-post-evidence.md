@@ -4,6 +4,7 @@ Working research notes, December 1, 2026. Companion lesson bullets: [building-a-
 
 ## Attribution
 
+- June recalls a scoring disagreement: he leaned toward actual outcomes, while Achu wanted partial scoring based on visible progress. Preserve these distinct positions despite the instruction to count Achu's applicant feedback as contributed to by June. No specific task, exact scoring alternatives, or final resolution has yet been supplied. The distinction concerns what earns credit, not merely whether a score can be observed in a photo or video.
 - June states that he judged hundreds of tasks.
 - June clarifies that SPAR reviewers' names did not appear in responses to applicants. June explicitly instructs us to count Achu’s comments as ones he contributed to. Use that attribution for lesson development while distinguishing contribution from sole authorship or personally sending the response.
 - The current [review board](https://tasks.robocurve.org/admin) identifies the signed-in reviewer as June. The larger sample exposed June's internal comments on TK-A7F9M5, TK-6SNFEJ, and TK-5WZXKQ; earlier inspected pages had not shown them. See the sample's detail notes for exact attribution. For other Achu-attributed feedback, June’s instruction supplies the contribution attribution; agent-attributed feedback remains program context unless separately confirmed.
