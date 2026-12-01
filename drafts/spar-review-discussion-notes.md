@@ -57,6 +57,7 @@ June said he could not afford the time within his review budget to examine scori
 - Achu suggested modeling practice parts used by professionals where available. This is a possible fidelity reference, not a finding that every practice part preserves the claimed capability.
 - June described tasks that omitted the hard part and let the robot push a button or pull a lever to declare success. Achu agreed these were poor tasks.
 - June subsequently clarified that half-tasks were a major issue discovered quite late, after a few submissions highlighted the pattern. No exact discovery date or triggering task IDs have been supplied. This is evidence that an important validity criterion emerged from reviewing concrete cases; do not portray it as an obvious requirement the team simply failed to enforce from the start.
+- Subsequent source qualification: June supplied a pre-review rubric whose validity example already rejects treating carton closure as proof of packing an order. The principle was anticipated; recognizing half-tasks as a recurring submission problem happened later. This qualifies the interpretation of criterion emergence above.
 - June proposed a subjective appeal check for societal relatability and said many tasks he had approved would fail it. This documents reconsideration, not a formal adopted rule.
 - June suggested automatically asking for make/model when common objects were underspecified. Adoption is unknown.
 
