@@ -21,6 +21,7 @@ He reported rejecting most manikin tasks involving a robot acting on a person, a
 - He proposed a perishables exception for bananas because they are cheap, abundant, and available year-round; adoption is unknown.
 - He identified tape as easy in real life but difficult to simulate.
 - He observed substantial interest in wet-lab automation, many cable-connection tasks, and many elementary heat-hazard tasks. He floated a separate wet-lab benchmark program; implementation is unknown.
+- June later specified that a huge volume of tasks in the **Other** category were wet-lab tasks. This is his qualitative observation; no category-wide count or proportion has been computed. It strengthens the connection between the submission pattern and his proposal for a separate wet-lab program.
 - He was unsure how to phrase rejections kindly.
 
 ## Missing feedback and revision review
