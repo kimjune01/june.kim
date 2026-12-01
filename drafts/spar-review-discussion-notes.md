@@ -14,6 +14,8 @@ June summarized a large portion of his comments as:
 
 He reported rejecting most manikin tasks involving a robot acting on a person, and proposed bulk rejection. This records his practice and proposal; it does not establish a program-wide manikin exclusion. He also said he was revisiting previously reviewed tasks and changing his mind.
 
+June subsequently confirmed that he ended up rejecting many manikin tasks. The second sample's TK-DYJ8U2 detail page exposes his internal rejection comment about the gap between a real person and a manikin, supporting one concrete instance. No count of his manikin decisions has been established.
+
 ## Practical scope and collection design
 
 - June asked about a cap on specialized-equipment spending and how much work Robocurve would undertake constructing facsimiles.
