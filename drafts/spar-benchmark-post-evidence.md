@@ -98,6 +98,8 @@ The manifest records all 120 selected rows, rather than only examples that suppo
 
 **June's assessment of the cost:** the team initially wanted to accept ambitious tasks, but that ambition was dulled by requiring tasks to run in a benchtop setting. Preserve this as a substantive loss of scope, alongside the practical reasons for narrowing. Do not present the evolution solely as better criteria or improved execution. This assessment does not establish that every accepted task was easy for the robot; ease of staging and difficulty of solving are different dimensions.
 
+**June's clarification of embodiment and space:** other embodiments were mentioned as potentially acceptable, but no team submitted humanoid tasks, and tasks requiring more space were rejected. In context, “humanoid tasks” refers to tasks performed by a humanoid embodiment. This differs from the inspected humanoid-assembly tasks, where bench-mounted YAM arms manipulate humanoid components. Attribute the program-wide submission claim and space-based rejections to June's account; the 120-record sample does not establish either exhaustively. The original eligibility wording and specific space-rejection examples have not yet been retrieved. Supported lesson: stated openness to other embodiments did not translate into broader coverage in practice.
+
 Read the dated observations below within that broader transition, without assigning the switch to a particular meeting:
 
 1. September: broad impact categories, pilot proposals, and selection-rubric design.
