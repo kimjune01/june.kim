@@ -94,6 +94,8 @@ The manifest records all 120 selected rows, rather than only examples that suppo
 
 **June's further clarification of the narrowing:** as in-person execution became more immediate, the team had to accept a narrower subset: tasks that simulate well and are easy to set up in real life. This supplies the operational selection principle behind the increasingly concrete requirements. It does not imply that every accepted task met both conditions perfectly. A lesson inferred from this constraint is that the resulting collection's coverage reflects simulation and setup feasibility as well as the abilities the program hoped to measure.
 
+**June's concrete examples:** fluid behavior and viscosity were difficult to simulate, and some equipment was too expensive in real life. Treat these as firsthand explanations of the constraints, not a claim that all fluid tasks were rejected. Related inspected evidence: TK-6SNFEJ explicitly uses an estimated pose/contact-based film rule with no liquid simulation; its displayed feedback concerns physical scoring, not a rejection for viscosity. TK-GRQ6XF requests a cheaper microscope alternative. TK-6YUJWA's history requests replacing the expensive WidowX, followed by a requirement to verify the cheaper Koch arm's dynamics. These examples illustrate the two constraints without assigning an unobserved rejection rationale to a particular task.
+
 Read the dated observations below within that broader transition, without assigning the switch to a particular meeting:
 
 1. September: broad impact categories, pilot proposals, and selection-rubric design.
