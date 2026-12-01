@@ -6,6 +6,7 @@
 - Started with application questions and the selection rubric alongside Rahil; moved into reviewing concrete submissions.
 - Treat Achu’s comments as feedback June contributed to, per June’s instruction. Applicant responses were consolidated under the program; SPAR reviewers’ names did not appear on them.
 - Supporting task IDs, dates, and source details: [evidence notes](spar-benchmark-post-evidence.md).
+- Expanded research: [120 decision records](spar-benchmark-task-sample.md) across four teams, November 5–24; 80 have written feedback attributed to Achu. Fourteen task detail pages inspected in total. This is a purposive sample of submission versions, not 120 independent task ideas or a count of June's lifetime reviews.
 
 ## Technical lessons
 
@@ -18,6 +19,14 @@
 - **Design physical scoring alongside the simulation.** The nasal-swab appeal raised concerns about dependence on a custom load-cell rig, logger, and scoring software. A simulator’s precise state measurements need a practical counterpart on the real table. TK-QM2CFA.
 - **Specify setup, reset, tolerances, and failure conditions.** Reproducibility depends on the whole trial procedure, including what happens before and after the robot acts.
 - **Recheck solvability after a revision.** The hotend feedback requested a new full-score demonstration with the repaired mechanism and within the action limit. A demonstration of the earlier version cannot validate the changed task.
+- **Adding an object is different from testing its use.** A humanoid-leg revision added bolts and a screwdriver as props but did not use or score them. My visible comment was “demo video does not involve fasteners.” The next request specified starting and tightening two M3 bolts, with matching scoring and demonstrations. TK-EYC3T9 → TK-A7F9M5 → TK-ZL2MBB.
+- **Remove incidental mess without removing the ability.** The mirror-inspection task replaced a wet trace and custom light with a printed patch and a commercial lighted mirror. The revision preserved inspection through a narrow gap while simplifying reset and avoiding a drying-time constraint. TK-39HZTZ → TK-7CVH8J.
+- **Make the score inspectable on the physical result.** For a smear task, feedback asked for visible ridges or a second film edge in a photograph instead of timing and distance measurements from video. Choose an observable proxy that still measures the intended failure. TK-6SNFEJ.
+- **Measure the mechanics that matter.** Replacing an expensive arm with a cheap one did not establish matching torque-off dynamics. A wafer-box substitute still needed measured cushion force and latch torque within the robot's capability. TK-6YUJWA; TK-5WZXKQ.
+- **Initial conditions are part of task difficulty.** Requests to start a pouch or paper flat, and jump leads loose in a pile, prevented convenient staging from removing the handling problem. TK-N5GU6U; TK-PH7XKD; TK-MKGN7L.
+- **Specify what another lab must buy.** “A folding stool,” “tube caps,” or “a BRIO Labyrinth” leaves meaningful variation. Review repeatedly asked for a model, purchasable layout, or reproducible drawing. TK-TN4M9Z; TK-B85W57; TK-TP38XF; TK-GZYPZG.
+- **A successful script may have information the robot cannot observe.** The tether-recovery response asked for a full-score demonstration using robot-observable information. A low model score alongside a privileged-state demonstration does not by itself establish a useful benchmark. TK-RLZC9K.
+- **Bind demonstrations to task versions.** A revised suction-liner closure still used old recordings and had pending revised scores; specifying dimensions was not enough to demonstrate retention during carrying. TK-AKVPF9.
 - **Judge novelty by the ability added to the collection.** Changing a fuse to a switch or another component does not automatically create a new test. Compare coordination demands, failure modes, and physical interactions.
 - **Expect novelty judgments to depend on the growing collection.** A fixed novelty rule can become harder to satisfy as earlier submissions cover more abilities. Similarity search gives reviewers concrete comparison cases.
 - **Require evidence for the claimed impact.** Late comparator-task feedback asked for evidence of how widely workers performed the relevant measurement. A plausible occupational story needs support. TK-ZPA52T.
@@ -31,12 +40,17 @@
 - **November 10: sharpen importance, novelty, and fidelity.** Review discussions used concrete cases to distinguish new abilities from cosmetic variations and useful simplifications from changes that removed the claimed skill.
 - **Late November: specify what a physical evaluation must preserve.** Feedback addressed exact mechanisms, grasp geometry, reproducible scoring, category fit, and overlap with existing tasks.
 - **Distinguish a clearer rule from a changed rule.** These examples show increasingly specific applications of criteria. They do not establish when every requirement was introduced or that all criteria tightened uniformly.
+- **Use revision chains for the strongest evidence of narrowing.** “Add fasteners” became “start and tighten two M3 bolts,” while a general reproducibility concern became exact equipment, cleanup, and measurement requests. Novelty rejection already appears November 5 and fidelity objections by November 11–12; avoid presenting these as newly invented late-November requirements.
+- **Keep exceptions visible.** The accepted humanoid-leg revision displays sub-full-score demos across three PCs. An accepted contour-gauge task still carries a request for a specified profile. Acceptance alone does not prove every criterion was satisfied or every task physically validated.
 
 ## Organizational wins and practices worth keeping
 
 - **Preserve feedback across revisions.** The board links earlier submissions and decisions, so a reviewer can check whether the requested repair was made.
 - **Show changes directly.** Instruction, scoring, setup, fidelity, and code diffs make revisions inspectable. The lamp and hotend histories provide concrete examples.
 - **Give authors a repair they can act on.** Removing a specific hint or restoring a locking mechanism provides a clear next step. The two revision trails end in acceptance.
+- **Distinguish an unfinished request from a new one.** Wafer-box feedback acknowledged the cheaper discs, repeated the unresolved force measurements, and explicitly labelled the equipment-cost request as new. This makes a revision's obligations easier to follow. TK-5WZXKQ.
+- **Acknowledge a successful repair before changing the framing.** The ECG-lead appeal response recognized that requested changes had been made, then asked for a generic cable-testing context and occupational evidence. TK-3Q54D7.
+- **Preserve the difference between individual comments and the consolidated verdict.** Three newly inspected pages expose June's internal comments. They do not always match the final response: for the smear task, June suggested including sample deposition, while the applicant response focused on photographic scoring. The record supports shared deliberation, not sole authorship of every Achu response.
 - **Share boundary cases for calibration.** Reviewers disagreed sharply on some tasks. June’s Slack post was cited as a useful example of sharing a case; the original post still needs to be retrieved before describing it in detail.
 - **Use the agent to supply useful context.** Similarity flags were singled out as valuable in the meeting notes. They help a reviewer compare the submission with existing tasks.
 - **Retain human judgment when recommendations disagree.** The accepted lamp revision displays an agent recommendation of strong reject. This shows that the recommendation did not determine the final outcome; the internal override rationale has not been retrieved.

@@ -6,13 +6,14 @@ Working research notes, December 1, 2026. Companion lesson bullets: [building-a-
 
 - June states that he judged hundreds of tasks.
 - June clarifies that SPAR reviewers' names did not appear in responses to applicants. June explicitly instructs us to count Achu’s comments as ones he contributed to. Use that attribution for lesson development while distinguishing contribution from sole authorship or personally sending the response.
-- The current [review board](https://tasks.robocurve.org/admin) identifies the signed-in reviewer as June. Completed task pages inspected show specifications and final feedback, but do not expose individual reviewer comments. Individual review histories have not been retrieved. For Achu-attributed feedback, June’s instruction supplies the contribution attribution; agent-attributed feedback remains program context unless separately confirmed.
+- The current [review board](https://tasks.robocurve.org/admin) identifies the signed-in reviewer as June. The larger sample exposed June's internal comments on TK-A7F9M5, TK-6SNFEJ, and TK-5WZXKQ; earlier inspected pages had not shown them. See the sample's detail notes for exact attribution. For other Achu-attributed feedback, June’s instruction supplies the contribution attribution; agent-attributed feedback remains program context unless separately confirmed.
 - Chrome's extension attachment failed; the task board was read through the Chrome window's accessibility interface. No decisions or comments were submitted.
 
 ## Sources
 
 - [Saved meeting summaries](spar-meeting-notes-fall-2026.md): September 22, October 8 and 13, November 10 and 24.
 - [Review board](https://tasks.robocurve.org/admin), Review queue and Decisions views. Find entries by the task IDs below. No stable task-specific URL was exposed in the inspected UI.
+- [Expanded sample and manifest](spar-benchmark-task-sample.md): 120 distinct decision records across four teams, November 5–24; 80 with written feedback, all decisions attributed to Achu. Outcomes deliberately sampled: 41 accepted, 34 revise, 45 final rejection. Ten additional detail pages inspected, fourteen total including prior work. The 486 candidate rows were not all read in depth. Task IDs include related versions, not independent ideas.
 
 ## Verified revision: safety inference
 
@@ -62,7 +63,19 @@ Entries read in the Decisions view, newest first:
 - Instruction asks for two tubes to be loaded ready for a run; it does not give the balancing rule.
 - Full score requires both tubes seated in opposite pockets, held for one second. Partial credit is available for one seated tube with the other clear.
 - Fidelity explicitly discloses a fixed mock rotor, square vertical pockets, no lid or spinning, equal-weight cylindrical tubes, and simulator limits concerning settling and gripper release.
-- Important distinction: November 3 is the submission date; the inspected detail did not show the acceptance date. Do not use it alone to date a policy change.
+- Expanded Decisions sample establishes acceptance on **November 5, 6:15 PM**, by Achu. November 3 remains the submission date.
+
+## Stronger examples from the expanded sample
+
+- **TK-EYC3T9 → TK-A7F9M5 → TK-ZL2MBB:** verified humanoid-leg revision chain. “Add fasteners” first produced unused props. June's Nov 21 internal comment identified that the demo did not involve fasteners; Achu's response specified performing and scoring two bolt insertions. The next version was accepted. Its displayed demo scores remained 0.6/0.6/0.4, so do not claim acceptance proves a full-score demo or consistent execution across machines.
+- **TK-39HZTZ → TK-7CVH8J:** verified mirror-inspection chain. Achu's Nov 19 feedback replaced wet trace/custom lighting with a dry patch/commercial lighted mirror, with explicit cleanup. Accepted Nov 21; reported tests include failure cases for marking without looking and touching the hidden face. These reports were not independently executed.
+- **TK-AKVPF9:** stale demonstrations after a closure change; explicit request for new demo/model runs and retention during handling.
+- **TK-6YUJWA / TK-5WZXKQ:** cheap substitutes still need measured dynamics/forces. The wafer-box response distinguishes unresolved feedback from a newly raised cost request.
+- **TK-6SNFEJ:** applicant feedback shifts scoring toward visible finished-slide defects. June's internal suggestion instead concerns adding sample deposition, demonstrating that internal contribution and consolidated wording are distinct.
+- **TK-RLZC9K:** a full-score demonstration must use robot-observable information, not simply achieve a score with privileged state.
+- **Early counterexamples to a simple tightening story:** duplicate rejection on Nov 5 (TK-UFL82F), scale/fidelity objection Nov 11 (TK-SXF24L), oversimplification Nov 12 (TK-U3S7ZZ). These criteria were already in use before the late-November examples.
+
+The manifest records all 120 selected rows, rather than only examples that support the emerging narrative. Blank acceptance feedback and exceptions limit what can be inferred about review rationale or uniformity.
 
 ## Organizational evidence
 
