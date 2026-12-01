@@ -88,7 +88,7 @@ The manifest records all 120 selected rows, rather than only examples that suppo
 
 ## Working interpretation of how criteria narrowed
 
-**June's firsthand clarification:** the program initially accepted benchmarks, then converted to accepting individual tasks. This is a change in the unit of acceptance, not merely stricter criteria for the same submission type. The exact transition date and reasons have not yet been established. The November task-board sample documents the later task-selection phase; it cannot by itself reconstruct the earlier benchmark-selection process.
+**June's firsthand clarification:** the program initially accepted benchmarks, then converted to accepting individual tasks because there was too much overlap among tasks. Bundles were supposed to establish something in aggregate; the switch lost some of that inference. This is a change in the unit of acceptance with a tradeoff between reducing overlap and preserving the intended aggregate claim. The exact transition date, particular aggregate claims, and extent of the loss have not yet been specified. The November task-board sample documents the later task-selection phase; it cannot by itself reconstruct the earlier benchmark-selection process or quantify that tradeoff.
 
 Read the dated observations below within that broader transition, without assigning the switch to a particular meeting:
 
