@@ -35,6 +35,7 @@
 
 ## How the criteria became narrower
 
+- **Scope narrowed through individual rejections.** I had raised some of these concerns ahead of time, but they did not stick until we were evaluating actual tasks. The reduction in scope emerged through concrete acceptance decisions rather than a single explicit revision of the vision.
 - **Making tasks runnable on a benchtop dulled the original ambition.** We initially wanted to accept ambitious tasks. As physical execution approached, we increasingly selected tasks that simulated well and were easy to set up on a benchtop. That requirement narrowed what we could attempt, including otherwise compelling tasks. This was a cost of making the evaluation runnable, alongside the gains in practicality.
 - **Nominal eligibility was broader than the practical scope.** Other embodiments were mentioned as potentially acceptable, but no team submitted tasks performed by humanoids, and tasks requiring more space were rejected. Leaving the door open to an embodiment did not produce coverage of it. The humanoid-assembly examples here use bench-mounted arms to manipulate humanoid parts; they do not test a humanoid performing the task.
 - **Miniatures exposed the conflict between fitting the bench and preserving the task.** Some teams tried scaled-down versions to overcome the space constraint. After roughly the first week of reviewing, we had to reject all scaled-down tasks. One recorded example is the 1:10 wheelchair-reach task, rejected because its scale did not represent the claimed capability. TK-SXF24L, November 11.
@@ -54,6 +55,7 @@
 
 ## Organizational wins and practices worth keeping
 
+- **Turn anticipated constraints into concrete decisions early.** Raising concerns did not make them effective selection criteria. A lesson for a future program: review representative proposals against simulation, equipment, space, and setup limits before teams invest heavily, then state what those decisions exclude from the program's scope. This is a proposed improvement, not a process we verified was used.
 - **Who runs the evaluation shapes what can be accepted.** Taking responsibility for physical execution makes equipment sourcing, cleanup, reset, and scoring part of the operator's workload. The warehouse move offers a practical explanation for increasingly concrete review requirements; it does not by itself establish that evaluations were completed or became more efficient.
 - **Feasibility shapes both ambition and coverage.** The benchtop setting helped define which tasks we could accept, and therefore which abilities the collection could speak to. Lesson: keep track of the ambitious tasks excluded by the setup constraints so the resulting benchmark's claims stay within what it actually measures.
 - **Changing the unit of acceptance has an inferential cost.** Task-level selection addressed overlap, but a collection of individually useful tasks does not automatically support the claim a deliberately assembled bundle was meant to establish. The lesson is to track both what each task adds and what the selected collection lets us conclude.
