@@ -1,12 +1,12 @@
 # Evidence for the robotics benchmark post
 
-Working research notes, December 1, 2026. Companion draft: [building-a-robotics-benchmark.md](building-a-robotics-benchmark.md).
+Working research notes, December 1, 2026. Companion lesson bullets: [building-a-robotics-benchmark.md](building-a-robotics-benchmark.md).
 
 ## Attribution
 
 - June states that he judged hundreds of tasks.
-- June clarifies that SPAR reviewers' names did not appear in responses to applicants. Internal review contributions must be distinguished from consolidated applicant feedback and final decisions.
-- The current [review board](https://tasks.robocurve.org/admin) identifies the signed-in reviewer as June. Completed task pages inspected show specifications and final feedback, but do not expose individual reviewer comments. No task below has yet been verified as personally reviewed by June.
+- June clarifies that SPAR reviewers' names did not appear in responses to applicants. June explicitly instructs us to count Achu’s comments as ones he contributed to. Use that attribution for lesson development while distinguishing contribution from sole authorship or personally sending the response.
+- The current [review board](https://tasks.robocurve.org/admin) identifies the signed-in reviewer as June. Completed task pages inspected show specifications and final feedback, but do not expose individual reviewer comments. Individual review histories have not been retrieved. For Achu-attributed feedback, June’s instruction supplies the contribution attribution; agent-attributed feedback remains program context unless separately confirmed.
 - Chrome's extension attachment failed; the task board was read through the Chrome window's accessibility interface. No decisions or comments were submitted.
 
 ## Sources
@@ -85,9 +85,9 @@ This is a qualitative account supported by selected examples. It is not a quanti
 
 ## Missing firsthand material
 
-- Two or three tasks carrying June's internal comments, with timestamps and task versions.
+- Optional supporting internal comments with timestamps and task versions; Achu-attributed feedback can already be treated as contributed to by June under his explicit instruction.
 - A case where June changed his mind, or another reviewer's example changed how he applied a criterion.
 - One organizational improvement June regards as a demonstrated win, with its effect and ownership stated accurately.
 - Original Slack calibration example.
 
-The November 24 notes record a proposed Ryan/June post affiliated with Robocurve and a planned check with Jay. This draft has not been published or sent for approval.
+The November 24 notes record a proposed Ryan/June post affiliated with Robocurve and a planned check with Jay. These lesson bullets have not been published or sent for approval.
