@@ -35,6 +35,7 @@
 
 ## How the criteria became narrower
 
+- **A possible turning point: Robocurve became the physical operator.** My recollection is that the driving principle shifted when Robocurve moved into a warehouse and was expected to run the benchmarks there themselves. That helps explain the emphasis on tasks the team could procure, set up, execute, score, and reset in person. The timing and its relationship to the switch from benchmarks to tasks still need pinning down.
 - **The central transition: from accepting benchmarks to accepting tasks.** Bundles were meant to support an aggregate claim, but we found too much overlap among tasks. Switching to individual acceptance let us select at the level where overlap occurred, while losing some of the bundles' intended inference. The later task reviews document that task-selection phase; they should not be projected backward onto the entire program.
 - **September: broad purpose and categories.** Define what useful robotics benchmarks should contribute—jobs, AI timelines, societal relevance, or safety—and develop proposals alongside the selection rubric.
 - **October: practical constraints.** Make task design fit the hardware, materials budget, and simulation-to-physical evaluation process.
@@ -47,6 +48,7 @@
 
 ## Organizational wins and practices worth keeping
 
+- **Who runs the evaluation shapes what can be accepted.** Taking responsibility for physical execution makes equipment sourcing, cleanup, reset, and scoring part of the operator's workload. The warehouse move offers a practical explanation for increasingly concrete review requirements; it does not by itself establish that evaluations were completed or became more efficient.
 - **Changing the unit of acceptance has an inferential cost.** Task-level selection addressed overlap, but a collection of individually useful tasks does not automatically support the claim a deliberately assembled bundle was meant to establish. The lesson is to track both what each task adds and what the selected collection lets us conclude.
 - **Preserve feedback across revisions.** The board links earlier submissions and decisions, so a reviewer can check whether the requested repair was made.
 - **Show changes directly.** Instruction, scoring, setup, fidelity, and code diffs make revisions inspectable. The lamp and hotend histories provide concrete examples.

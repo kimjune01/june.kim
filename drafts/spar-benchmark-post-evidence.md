@@ -90,6 +90,8 @@ The manifest records all 120 selected rows, rather than only examples that suppo
 
 **June's firsthand clarification:** the program initially accepted benchmarks, then converted to accepting individual tasks because there was too much overlap among tasks. Bundles were supposed to establish something in aggregate; the switch lost some of that inference. This is a change in the unit of acceptance with a tradeoff between reducing overlap and preserving the intended aggregate claim. The exact transition date, particular aggregate claims, and extent of the loss have not yet been specified. The November task-board sample documents the later task-selection phase; it cannot by itself reconstruct the earlier benchmark-selection process or quantify that tradeoff.
 
+**June's interpretation of the driving change:** “i think the driving principle had shifted when robocurve moved into a warehouse where they are supposed to actually run the benchmarks themselves in person.” Preserve the uncertainty in this recollection. It suggests that responsibility for physical execution made operational feasibility more central to selection. The October notes about in-house physical evaluation and later feedback about equipment, forces, scoring, and reset are consistent with that explanation, but do not independently date the warehouse move or establish that it caused the switch to individual tasks. Expected responsibility for running evaluations is not evidence that those evaluations were completed.
+
 Read the dated observations below within that broader transition, without assigning the switch to a particular meeting:
 
 1. September: broad impact categories, pilot proposals, and selection-rubric design.
