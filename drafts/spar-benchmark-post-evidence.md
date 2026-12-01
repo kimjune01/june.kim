@@ -92,6 +92,8 @@ The manifest records all 120 selected rows, rather than only examples that suppo
 
 **June's interpretation of the driving change:** “i think the driving principle had shifted when robocurve moved into a warehouse where they are supposed to actually run the benchmarks themselves in person.” Preserve the uncertainty in this recollection. It suggests that responsibility for physical execution made operational feasibility more central to selection. The October notes about in-house physical evaluation and later feedback about equipment, forces, scoring, and reset are consistent with that explanation, but do not independently date the warehouse move or establish that it caused the switch to individual tasks. Expected responsibility for running evaluations is not evidence that those evaluations were completed.
 
+**June's further clarification of the narrowing:** as in-person execution became more immediate, the team had to accept a narrower subset: tasks that simulate well and are easy to set up in real life. This supplies the operational selection principle behind the increasingly concrete requirements. It does not imply that every accepted task met both conditions perfectly. A lesson inferred from this constraint is that the resulting collection's coverage reflects simulation and setup feasibility as well as the abilities the program hoped to measure.
+
 Read the dated observations below within that broader transition, without assigning the switch to a particular meeting:
 
 1. September: broad impact categories, pilot proposals, and selection-rubric design.
