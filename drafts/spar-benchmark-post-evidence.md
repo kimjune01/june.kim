@@ -4,7 +4,7 @@ Working research notes, December 1, 2026. Companion lesson bullets: [building-a-
 
 ## Attribution
 
-- June recalls a scoring disagreement: he leaned toward actual outcomes, while Achu wanted partial scoring based on visible progress. Preserve these distinct positions despite the instruction to count Achu's applicant feedback as contributed to by June. No specific task, exact scoring alternatives, or final resolution has yet been supplied. The distinction concerns what earns credit, not merely whether a score can be observed in a photo or video.
+- June recalls a scoring disagreement: he leaned toward actual outcomes, while Achu wanted partial scoring based on visible progress. The subsequently supplied Slack exchange clarifies the purpose and working resolution: Achu wanted within-task model discrimination, June expected across-task discrimination, and June agreed to stop challenging those partial scores. No specific task ID is attached. Preserve these distinct positions despite the instruction to count Achu's applicant feedback as contributed to by June.
 - June's concrete objection: robots could receive **0.25 merely for touching or grasping the object**, which he regarded as an unjustified reward without a meaningful task outcome. No task ID has been attached to this recollection; do not assign this scoring rule to an inspected task without checking it. This clarifies the dispute over the significance of intermediate-action credit; it does not establish opposition to all partial scoring.
 - June states that he judged hundreds of tasks.
 - June clarifies that SPAR reviewers' names did not appear in responses to applicants. June explicitly instructs us to count Achu’s comments as ones he contributed to. Use that attribution for lesson development while distinguishing contribution from sole authorship or personally sending the response.
@@ -13,6 +13,7 @@ Working research notes, December 1, 2026. Companion lesson bullets: [building-a-
 
 ## Sources
 
+- [Slack discussion notes supplied by June](spar-review-discussion-notes.md): recurring review categories, revision-history problems, request for diffs, scoring debate and working resolution, reviewer feedback, maintenance, budget, and fidelity concerns. Dates and permalinks were not supplied. Proposals and commitments are distinguished from implemented changes.
 - [Saved meeting summaries](spar-meeting-notes-fall-2026.md): September 22, October 8 and 13, November 10 and 24.
 - [Review board](https://tasks.robocurve.org/admin), Review queue and Decisions views. Find entries by the task IDs below. No stable task-specific URL was exposed in the inspected UI.
 - [Expanded sample and manifest](spar-benchmark-task-sample.md): 120 distinct decision records across four teams, November 5–24; 80 with written feedback, all decisions attributed to Achu. Outcomes deliberately sampled: 41 accepted, 34 revise, 45 final rejection. Ten additional detail pages inspected, fourteen total including prior work. The 486 candidate rows were not all read in depth. Task IDs include related versions, not independent ideas.
@@ -84,7 +85,7 @@ The manifest records all 120 selected rows, rather than only examples that suppo
 
 - November 10 meeting: significant disagreement between reviewers; June's earlier Slack post cited as a useful calibration example. Need the original post or internal comments before describing its content or outcome.
 - November 10 meeting: similarity detection by the review agent described as useful. Debate mode, reviewer leaderboard, and a shared heuristics document were proposed or agreed; implementation and impact are not established by those notes.
-- December 1 UI: revision histories and field/code diffs are implemented and visible.
+- December 1 UI: revision histories and field/code diffs are implemented and visible. The supplied Slack exchange documents June requesting diffs and Achu committing to the change. This supports a concrete contribution to the review process; its effect on throughput is unmeasured.
 - December 1 UI: review queue tracks a 48-hour verdict goal, comments needed, and tasks with two comments waiting only for a decision.
 - December 1 dashboard and Decisions header: zero pending; 570 accepted; 1,537 revise and 3,195 strong reject, 5,302 decided total. These are UI counts at inspection, not necessarily unique ideas or final real-world validated benchmarks. The accepted queue's row count differs from the header, so do not infer exact program-wide rates without resolving counting semantics.
 - November 24 meeting: roughly 560 accepted tasks; appeals remained. Do not use the meeting's projected 570–580 as a final number.
@@ -124,8 +125,8 @@ This is a qualitative account supported by selected examples. It is not a quanti
 ## Missing firsthand material
 
 - Optional supporting internal comments with timestamps and task versions; Achu-attributed feedback can already be treated as contributed to by June under his explicit instruction.
-- A case where June changed his mind, or another reviewer's example changed how he applied a criterion.
+- A task-specific change of mind. Supplied Slack excerpts already document June reconsidering earlier judgments and agreeing to stop challenging intermediate-action partial scores after Achu clarified their intended purpose.
 - One organizational improvement June regards as a demonstrated win, with its effect and ownership stated accurately.
-- Original Slack calibration example.
+- The specific Slack calibration example cited in the November 10 meeting; other firsthand Slack exchanges have now been supplied and saved.
 
 The November 24 notes record a proposed Ryan/June post affiliated with Robocurve and a planned check with Jay. These lesson bullets have not been published or sent for approval.

@@ -11,7 +11,9 @@
 
 ## Technical lessons
 
-- **Partial credit should mean something about the task's purpose.** We debated partial scoring for visible progress versus actual outcomes. I leaned toward outcomes; Achu wanted visible progress. I objected to robots earning 0.25 simply for touching or grasping an object: that could award a quarter of the available score without achieving any useful part of the task. The concern was what the credit represented, rather than opposition to every form of partial credit. A useful distinction to develop is between completing a meaningful partial outcome and merely performing an intermediate action. Our final resolution is not recorded here.
+- **Decide where the score gets its discriminating power.** I objected to 0.25 credit for touching or moving an object without contributing to the outcome. I expected different tasks to distinguish models; Achu wanted partial scores to distinguish models within tasks as well. He clarified that these were evaluation scores, not rewards intended for training. I agreed to stop challenging those partial scores. That resolved how I would review them, while leaving the measurement question: what does a higher intermediate score let us conclude about useful capability?
+- **Preserve the hard part of the work.** Some submissions omitted the difficult operation and left the robot to push a button or pull a lever to declare success. Achu and I agreed these were poor tasks. A realistic final gesture does not establish that the intended ability was tested.
+- **Fidelity includes the environment and fixtures.** A tooth-cleaning task without the rest of the mouth, or a custom fixture that conveniently holds everything for the robot, can change the manipulation problem. Professional practice parts were suggested as a reference; their suitability still depends on what the task claims to measure.
 - **Define the ability before writing the instruction.** In the lamp task, explaining that the cord was too short and telling the robot to move the lamp gave away the hazard reasoning. The accepted revision kept only the request to put the plug in the tray. Original: TK-6V2MQF; revision: TK-YAY23F.
 - **Keep safety requirements in the score even when they are unstated in the prompt.** The lamp task penalized tipping, falling, and excessive sliding throughout the trial. Getting the plug into the tray was only part of success.
 - **The right amount of guidance depends on the capability being tested.** Removing procedural hints helped test hazard recognition in the lamp task. Detailed instructions could remain useful in the hotend task, where executing the physical manipulation was the challenge.
@@ -56,6 +58,13 @@
 
 ## Organizational wins and practices worth keeping
 
+- **Recurring cases produce useful review categories.** My own shorthand became pick-and-place, too easy, duplicate, toy problem, and specify make/model. These categories helped expose patterns, but I also revisited tasks and changed my mind. They were evolving judgments, not a frozen checklist.
+- **Make revision history visible before judging responsiveness.** I reported missing earlier comments and having to repeat myself. Achu said he generally incorporated my feedback, with occasional disagreements. The interface did not let me reliably distinguish omitted feedback, disagreement, and an author ignoring a request.
+- **Ask for tools that address the review bottleneck.** I requested revision diffs; Achu committed to adding them, and field/code diffs were visible in the board we later inspected. This is a concrete organizational win with a documented request and a subsequently visible feature; its effect on review time was not measured.
+- **Give reviewers feedback too.** I asked to see where Achu disagreed with my judgments so I could learn. He agreed to share specific instances. A review process needs a way to calibrate reviewers as well as correct submissions; follow-through on that promise is not established here.
+- **Acceptance creates a maintenance question.** I asked who would fix bugs after acceptance. The response expressed a goal of accepting bug-free tasks to ease physical implementation, but did not assign responsibility for later fixes.
+- **Fit review depth to the available time.** I could not examine scoring issues thoroughly within the review budget and hoped more checks could be automated. Scoring rigor requires time or reliable tooling; it cannot be assumed merely because tasks passed review.
+- **Consider suites around equipment already acquired.** I suggested developing several microscope-use and maintenance tasks if the equipment would be purchased anyway. Reusing an apparatus can reduce setup cost, while each task still needs to add a distinct ability. This was a proposal, not a verified outcome.
 - **Reviewing tasks was also how we learned to judge them.** A frozen rubric was impractical: we could only anticipate so much about task validity and quality before encountering submissions. Existing guidance, including a UK AISI guide June recalls, did not settle those judgments. An evolving rubric was part of the work, not evidence that all the criteria should have been known in advance.
 - **Make the implications of rubric changes explicit.** As concrete cases teach us what to require, record the reasoning and revisit what the resulting collection can establish. This allows the rubric to evolve while keeping its cumulative effect on scope visible. This is a lesson for future practice, not a verified process improvement from the program.
 - **Who runs the evaluation shapes what can be accepted.** Taking responsibility for physical execution makes equipment sourcing, cleanup, reset, and scoring part of the operator's workload. The warehouse move offers a practical explanation for increasingly concrete review requirements; it does not by itself establish that evaluations were completed or became more efficient.
@@ -67,7 +76,7 @@
 - **Distinguish an unfinished request from a new one.** Wafer-box feedback acknowledged the cheaper discs, repeated the unresolved force measurements, and explicitly labelled the equipment-cost request as new. This makes a revision's obligations easier to follow. TK-5WZXKQ.
 - **Acknowledge a successful repair before changing the framing.** The ECG-lead appeal response recognized that requested changes had been made, then asked for a generic cable-testing context and occupational evidence. TK-3Q54D7.
 - **Preserve the difference between individual comments and the consolidated verdict.** Three newly inspected pages expose June's internal comments. They do not always match the final response: for the smear task, June suggested including sample deposition, while the applicant response focused on photographic scoring. The record supports shared deliberation, not sole authorship of every Achu response.
-- **Share boundary cases for calibration.** Reviewers disagreed sharply on some tasks. June’s Slack post was cited as a useful example of sharing a case; the original post still needs to be retrieved before describing it in detail.
+- **Share boundary cases for calibration.** Reviewers disagreed sharply on some tasks. The supplied Slack excerpts show me surfacing recurring categories and asking about boundaries; the specific post cited in the November 10 meeting has not been identified.
 - **Use the agent to supply useful context.** Similarity flags were singled out as valuable in the meeting notes. They help a reviewer compare the submission with existing tasks.
 - **Retain human judgment when recommendations disagree.** The accepted lamp revision displays an agent recommendation of strong reject. This shows that the recommendation did not determine the final outcome; the internal override rationale has not been retrieved.
 - **Track the step that is actually blocking a verdict.** The dashboard distinguishes tasks needing comments from tasks with two comments awaiting a final decision, and makes the 48-hour verdict goal visible.
@@ -76,7 +85,7 @@
 
 ## Examples still worth adding
 
-- June’s original Slack calibration post.
-- A case where June changed his judgment after discussion.
+- The specific Slack calibration post cited in the November 10 meeting; [supplied discussion notes](spar-review-discussion-notes.md) now document other review exchanges.
+- A specific task where June changed his judgment; the excerpts already establish reconsideration and the working resolution of the scoring disagreement.
 - A concrete example of a criterion becoming narrower that June remembers especially well.
 - Evidence of which organizational changes improved turnaround or reviewer agreement.
