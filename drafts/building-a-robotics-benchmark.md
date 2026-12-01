@@ -4,6 +4,7 @@
 
 - Judged hundreds of tasks through SPAR, contributing to Robocurve’s benchmarking program.
 - Started with application questions and the selection rubric alongside Rahil; moved into reviewing concrete submissions.
+- **We initially accepted benchmarks, then switched to accepting individual tasks.** This changed the unit of selection, as well as the criteria applied to it. June supplied this distinction directly; the transition date is not yet pinned down.
 - Treat Achu’s comments as feedback June contributed to, per June’s instruction. Applicant responses were consolidated under the program; SPAR reviewers’ names did not appear on them.
 - Supporting task IDs, dates, and source details: [evidence notes](spar-benchmark-post-evidence.md).
 - Expanded research: [120 decision records](spar-benchmark-task-sample.md) across four teams, November 5–24; 80 have written feedback attributed to Achu. Fourteen task detail pages inspected in total. This is a purposive sample of submission versions, not 120 independent task ideas or a count of June's lifetime reviews.
@@ -34,6 +35,7 @@
 
 ## How the criteria became narrower
 
+- **The central transition: from accepting benchmarks to accepting tasks.** The story starts with a change in what we accepted. The later task reviews show how we evaluated each task's ability, scoring, fidelity, and contribution to the collection. They should not be projected backward as if we had been selecting individual tasks throughout.
 - **September: broad purpose and categories.** Define what useful robotics benchmarks should contribute—jobs, AI timelines, societal relevance, or safety—and develop proposals alongside the selection rubric.
 - **October: practical constraints.** Make task design fit the hardware, materials budget, and simulation-to-physical evaluation process.
 - **Early November: clarify the target capability.** The November 5 lamp feedback distinguished independently recognizing a hazard from following explicit safety instructions.
@@ -45,6 +47,7 @@
 
 ## Organizational wins and practices worth keeping
 
+- **Choose the unit of acceptance deliberately.** Moving from benchmarks to individual tasks made each task the object of an acceptance or revision decision. A useful lesson to develop: task quality and collection quality need separate attention—an individually sound task can still duplicate an ability already covered.
 - **Preserve feedback across revisions.** The board links earlier submissions and decisions, so a reviewer can check whether the requested repair was made.
 - **Show changes directly.** Instruction, scoring, setup, fidelity, and code diffs make revisions inspectable. The lamp and hotend histories provide concrete examples.
 - **Give authors a repair they can act on.** Removing a specific hint or restoring a locking mechanism provides a clear next step. The two revision trails end in acceptance.

@@ -88,6 +88,10 @@ The manifest records all 120 selected rows, rather than only examples that suppo
 
 ## Working interpretation of how criteria narrowed
 
+**June's firsthand clarification:** the program initially accepted benchmarks, then converted to accepting individual tasks. This is a change in the unit of acceptance, not merely stricter criteria for the same submission type. The exact transition date and reasons have not yet been established. The November task-board sample documents the later task-selection phase; it cannot by itself reconstruct the earlier benchmark-selection process.
+
+Read the dated observations below within that broader transition, without assigning the switch to a particular meeting:
+
 1. September: broad impact categories, pilot proposals, and selection-rubric design.
 2. October: explicit hardware and budget constraints; simulation-first selection with physical evaluation in-house.
 3. Early November: a documented revision distinguishes safety inference from executing explicitly safe instructions.
