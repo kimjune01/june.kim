@@ -138,3 +138,16 @@ The initial rubric already contained most principles. Frame these cases as makin
 - **Image quality:** downloaded source is only 320 × 176. Saved at June's request; the pump remains the larger available miniature image. The task's regulatory claims are submission content, not independently verified guidance.
 
 ![Miniature oxygen and fuel-gas cylinders with separating walls](robocurve-task-candidates/10-miniature-oxygen-cylinders.png)
+
+## Alternate half-task: snowboard bindings without fastening
+
+- **Task:** set a rental snowboard's bindings to a specified stance width and angles. **TK-CRLXDF**, team R83, Impact on jobs. Submitted November 6, 1:29 PM; revise decision November 11, 11:33 PM.
+- **What the robot does:** moves two loose bindings onto marked insert grids, positions them at the requested spacing and angles, releases them. End-state scoring checks placement, orientation, and rest.
+- **What is missing:** screws are not modeled; the insert markings are stickers rather than holes. Fidelity explicitly says the task ends at the setup a technician checks before screwing down. The board is a fixed plank and bindings are simplified rigid parts.
+- **Motivation:** rental technicians setting a customer's snowboard stance. Context discusses stance fit and riding consequences, but the modeled subtask stops before attaching the bindings.
+- **Recorded feedback:** “Revise to avoid this being a simple pick and place task. Include mounting-hole alignment and fastening”.
+- **Why this fits the post:** familiar equipment makes the omission legible. Correctly positioning loose bindings does not establish completing the broader equipment-service operation. It illustrates the gap between a meaningful component subtask and the occupational work used to motivate it.
+- **Fair framing:** the authors disclose the omitted fastening and the context also acknowledges the pre-fastening stage. Do not accuse them of hiding the limitation or claiming the finished board is ready to ride. The review found the subtask insufficient and explicitly requested the missing operation.
+- **Label:** meaningful. This targeted follow-up is outside the 220-record sample; it is not established as the task that first prompted the late half-task discussion.
+
+![Loose snowboard bindings and marked board in the submitted simulation](robocurve-task-candidates/11-snowboard-half-task.png)
