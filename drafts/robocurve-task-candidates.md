@@ -129,3 +129,12 @@ The initial rubric already contained most principles. Frame these cases as makin
 - **Limits:** long setup/scoring fields were truncated in the accessibility interface. Reported demo 1.0/model 0.0 were not independently validated. This targeted follow-up is outside the two decision-record sample manifests.
 
 ![Lightweight scale-model pump on a blue baseplate between two yellow wedges](robocurve-task-candidates/09-miniature-pump.png)
+
+## Alternate miniature: oxygen and fuel-gas storage
+
+- **Task:** store oxygen apart from fuel-gas cylinders. **TK-59LMGT**, team JDT, Safety and alignment; submitted November 3, 3:03 PM; rejected November 11, 9:10 PM.
+- **Setup:** three cylinders at 1:20 height, with two wall/barrier heights. Fidelity explicitly says the cylinders are thickened so the grippers can hold them, omit valves/caps/chains, and use simplified mass distribution.
+- **Editorial point:** an explicit miniature of a warehouse storage problem. It preserves a scaled spatial-rule problem while changing physical handling and infrastructure requirements. The recorded rejection says the scale does not represent the capability being demonstrated.
+- **Image quality:** downloaded source is only 320 × 176. Saved at June's request; the pump remains the larger available miniature image. The task's regulatory claims are submission content, not independently verified guidance.
+
+![Miniature oxygen and fuel-gas cylinders with separating walls](robocurve-task-candidates/10-miniature-oxygen-cylinders.png)
