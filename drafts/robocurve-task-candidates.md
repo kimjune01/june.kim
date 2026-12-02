@@ -116,3 +116,16 @@ Source image is 320 × 176 pixels. The strongest visual treatment would combine 
 - **Alternative clean revision story: 5.** The lamp is easier to tell concisely than the multi-stage mirror history.
 
 The initial rubric already contained most principles. Frame these cases as making the criteria concrete, revealing interactions, or exposing gaps in application. Conclude with the three labels as a synthesis of an evolving rubric, rather than claiming the team invented all three requirements late.
+
+## Alternate miniature: pump installation on wedges
+
+- **Task:** align a pump outlet with a pipe by raising its baseplate 15 mm on two wedges without tilting it more than 2 degrees. **TK-UEK6R4**, team YXN, Impact on jobs. Submitted November 4, 11:59 AM; final rejection by Achu November 12, 2:49 PM.
+- **Explicit miniature evidence:** fidelity says the pump is a “light hollow scale model, so the small arms can move it.” No numerical scale ratio is supplied in the inspected text. Friction is reduced, guide posts stand in for anchor studs, and flanges are aligned but not bolted.
+- **June's visible comment:** Revise, November 10, 1:16 PM: “The scale of the models are not representative of actual jobs on site, where more elaborate setups would be required to set the rise of a large pump”.
+- **Final feedback:** scale of the items is not representative of the real-world context.
+- **Editorial value:** a direct example of fitting an industrial activity to the available robot by changing its size and load. This is stronger firsthand evidence than the wheelchair example and a useful substitute for candidate 1.
+- **Rubric refinement:** feasibility at reduced size and weight does not establish validity for the full-scale job. Coordinated wedge pushing can be a real component ability; the question is what larger claim this setup supports.
+- **Image:** downloaded source is **1280 × 704**, compared with the wheelchair's 320 × 176. It is still a simple simulation render; the larger file does not restore physical details omitted by the model.
+- **Limits:** long setup/scoring fields were truncated in the accessibility interface. Reported demo 1.0/model 0.0 were not independently validated. This targeted follow-up is outside the two decision-record sample manifests.
+
+![Lightweight scale-model pump on a blue baseplate between two yellow wedges](robocurve-task-candidates/09-miniature-pump.png)
