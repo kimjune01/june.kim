@@ -4,6 +4,10 @@ Ranked by surprise, explanatory value, and available evidence. Proposed structur
 
 Screenshots are original **simulation setup images** downloaded through the logged-in task board on December 1, 2026. They depict submitted scenes, not validated physical trials. Task IDs locate records in the [review board](https://tasks.robocurve.org/admin); no stable task-specific links were exposed. Sources: [first sample](spar-benchmark-task-sample.md), [second sample](spar-benchmark-second-sample.md), [pre-review rubric](spar-pre-review-rubric.md), and [discussion excerpts](spar-review-discussion-notes.md).
 
+## Source image quality
+
+Native image sizes: miniature and lamp 320 × 176; fasteners and bottle flip 640 × 360; vacuum and connector 640 × 352; denture 1280 × 720; mirror 1280 × 704. These are the downloaded source dimensions, not scaled browser captures. The miniature's exported demo frame is also 320 × 176. The lamp demo is 960 × 176 with multiple views, rather than a sharper view of the same scene. Those videos do not supply higher-detail replacements for the two smallest images. The denture and mirror images are the strongest existing assets for larger display; higher-resolution renders would be needed for comparable detail in the miniature and lamp examples.
+
 ## 1. A wheelchair-accessibility task at one-tenth scale
 
 - **Task:** put a first-aid kit and bandages within wheelchair reach. TK-SXF24L, final rejection November 11.
