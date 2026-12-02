@@ -151,3 +151,15 @@ The initial rubric already contained most principles. Frame these cases as makin
 - **Label:** meaningful. This targeted follow-up is outside the 220-record sample; it is not established as the task that first prompted the late half-task discussion.
 
 ![Loose snowboard bindings and marked board in the submitted simulation](robocurve-task-candidates/11-snowboard-half-task.png)
+
+## Alternate half-task visual: listening to a heart without sound
+
+- **Task:** listen at four heart sites on a manikin with a stethoscope. **TK-S8DUP9**, team AAG, Impact on jobs; submitted November 18, 9:13 PM. Final feedback rejects the physical ability as too simple.
+- **What is scored:** holding the chestpiece at four sites in order, with specified position, rim contact, force, and stillness, then returning it to its tray. The scorer labels each achieved contact state “heard.”
+- **What is omitted:** fidelity explicitly says the seal is judged from rim geometry, not sound; tubing and earpieces are not simulated. No interpretation of heart sounds is evaluated. The occupational context cites nursing heart assessments.
+- **Editorial hook:** a model can satisfy the task's “heard” conditions without hearing anything. This is a narrower physical subskill being used to motivate a broader activity.
+- **Fair framing:** this is not literally mere pick-and-place: it includes controlled contact against a curved torso. The title also specifies positioning and sealing. The evidence supports a question about what this component skill establishes, not an accusation that the authors claimed diagnostic competence. The recorded verdict cites simplicity rather than explicitly naming the absence of sound.
+- **June's visible comment:** Revise, November 19, 4:31 PM; asks to include a female manikin and suggests a UV-visible transparent marker for real-life assessment. Do not attribute the no-sound critique to that comment.
+- **Image:** original simulated torso and chestpiece scene. Saved as a visually different alternative to the snowboard; not identified as the original trigger for the half-task discussion. This follow-up is outside the 220 sampled records.
+
+![Manikin torso and stethoscope chestpiece between the robot arms](robocurve-task-candidates/12-stethoscope-without-sound.png)
