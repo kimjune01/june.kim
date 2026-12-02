@@ -44,7 +44,7 @@ Image is only 320 × 176 pixels in the source. Best paired with an enlarged text
 - **Evidence:** visible June rejection comment; documented omissions include soft tissue, saliva, suction, and resident movement. Do not generalize to every use of professional training manikins.
 - **Label:** feasible ∩ meaningful.
 
-![Box-like care head and denture rig used in the submitted simulation](robocurve-task-candidates/03-denture-manikin.png)
+![Box-like care head and denture rig used in the submitted simulation](../public/assets/robocurve-denture.png)
 
 ## 4. A standard vacuum and quick reset still weren't practical enough
 
@@ -137,7 +137,7 @@ The initial rubric already contained most principles. Frame these cases as makin
 - **Editorial point:** an explicit miniature of a warehouse storage problem. It preserves a scaled spatial-rule problem while changing physical handling and infrastructure requirements. The recorded rejection says the scale does not represent the capability being demonstrated.
 - **Image quality:** downloaded source is only 320 × 176. Saved at June's request; the pump remains the larger available miniature image. The task's regulatory claims are submission content, not independently verified guidance.
 
-![Miniature oxygen and fuel-gas cylinders with separating walls](robocurve-task-candidates/10-miniature-oxygen-cylinders.png)
+![Miniature oxygen and fuel-gas cylinders with separating walls](../public/assets/robocurve-oxygen.png)
 
 ## Alternate half-task: snowboard bindings without fastening
 
@@ -162,4 +162,4 @@ The initial rubric already contained most principles. Frame these cases as makin
 - **June's visible comment:** Revise, November 19, 4:31 PM; asks to include a female manikin and suggests a UV-visible transparent marker for real-life assessment. Do not attribute the no-sound critique to that comment.
 - **Image:** original simulated torso and chestpiece scene. Saved as a visually different alternative to the snowboard; not identified as the original trigger for the half-task discussion. This follow-up is outside the 220 sampled records.
 
-![Manikin torso and stethoscope chestpiece between the robot arms](robocurve-task-candidates/12-stethoscope-without-sound.png)
+![Manikin torso and stethoscope chestpiece between the robot arms](../public/assets/robocurve-stethoscope.png)
