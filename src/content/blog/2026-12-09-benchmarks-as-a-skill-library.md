@@ -1,6 +1,6 @@
 ---
 variant: post
-title: "Benchmarks as a Skill Library"
+title: "Benchmarks Are a Skill Library"
 tags: coding, cognition, methodology
 ---
 
