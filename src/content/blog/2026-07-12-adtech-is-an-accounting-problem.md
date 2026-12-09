@@ -128,7 +128,7 @@ An ad inside an AI conversation has no artifact. The impression is a sentence in
 
 The field evidence is young and already self-graded. [Koah](https://www.adweek.com/media/koah-adsense-for-chatgpt-series-a/) calls itself AdSense for GenAI, raised over twenty million dollars on the pitch, and [reports](https://www.prnewswire.com/news-releases/koah-launches-adsense-for-genai--monetization-standard-for-ai-chat-apps-302550115.html) a 7.5% click-through rate, four times the industry standard, with CPMs four to five times other platforms. Every number is self-reported, and there is no verification surface on which an independent number could stand. Nothing to accredit, nothing to wrap, nothing to crawl.
 
-Nobody has defined the units, either: what is an impression inside a generated answer? The brand was named? Recommended? Compared favorably? The line between a labeled placement and a paid answer is a field in the network's server. OpenAI, selling ads inside ChatGPT, promises [answers stay independent](/impressions-and-clicks), a promise checkable by no one outside OpenAI.
+Nobody has defined the units, either: what is an impression inside a generated answer? The brand was named? Recommended? Compared favorably? The line between a labeled placement and a paid answer is a field in the network's server. OpenAI, selling ads inside ChatGPT, promises answers stay independent, a promise checkable by no one outside OpenAI.
 
 The closest thing this channel has to an auditor is synthetic prompt monitoring, which polls the model with test questions. That is not auditing the books. That is calling the store to ask if your ad ran.
 
